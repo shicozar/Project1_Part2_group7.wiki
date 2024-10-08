@@ -10,7 +10,7 @@ This project includes:
 
 For detailed documentation, please refer to the following pages:
 - [Project Overview](https://github.com/shicozar/Project1_Part2_group7/wiki/Project%E2%80%90Overview)
-- [Static Website Creation](https://github.com/<username>/<repository>/wiki/Static-Website-Creation)
+- [Static Website Creation](https://github.com/shicozar/Project1_Part2_group7/wiki/Static-Website-Creation)
 - [AWS EC2 Deployment](https://github.com/<username>/<repository>/wiki/AWS-EC2-Deployment)
 - [Docker Creation and Deployment](https://github.com/<username>/<repository>/wiki/Docker-Creation-and-Deployment)
 - [Special Issues](https://github.com/<username>/<repository>/wiki/Special-Issues)
