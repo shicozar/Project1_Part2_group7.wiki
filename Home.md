@@ -14,7 +14,7 @@ For detailed documentation, please refer to the following pages:
 - [Docker Creation and Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/Docker-Creation-and-Deployment)
 - [AWS EC2 Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/AWS-EC2-Deployment)
 - [Special Issues](https://github.com/shicozar/Project1_Part2_group7/wiki/Special-Issues)
-- [YouTube Link](https://github.com/<username>/<repository>/wiki/YouTube-Link)
+- [YouTube Link](https://github.com/shicozar/Project1_Part2_group7/wiki/YouTube-Links)
 
 Let’s get started by exploring the sections below.
 
