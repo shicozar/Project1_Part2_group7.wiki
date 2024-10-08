@@ -83,7 +83,8 @@ This interactive feature helps guide user engagement by displaying a small float
 - **Bootstrap** was used to ensure the website is mobile-friendly.
 - **JavaScript interactions**:
    - Realigned navigation menu on window resizing.
-   - [Description of second interaction].
+   - This JavaScript file adds interactivity and responsiveness to the navbar of the Insightify website. It ensures that the navbar adapts its 
+     background color based on screen size, enhancing the user experience for mobile and desktop users alike.
 
 ## CSS Design
 ## style.css 
