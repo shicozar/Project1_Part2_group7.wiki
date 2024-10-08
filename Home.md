@@ -13,7 +13,7 @@ For detailed documentation, please refer to the following pages:
 - [Static Website Creation](https://github.com/shicozar/Project1_Part2_group7/wiki/Static-Website-Creation)
 - [Docker Creation and Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/Docker-Creation-and-Deployment)
 - [AWS EC2 Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/AWS-EC2-Deployment)
-- [Special Issues](https://github.com/<username>/<repository>/wiki/Special-Issues)
+- [Special Issues](https://github.com/shicozar/Project1_Part2_group7/wiki/Special-Issues)
 - [YouTube Link](https://github.com/<username>/<repository>/wiki/YouTube-Link)
 
 Let’s get started by exploring the sections below.
