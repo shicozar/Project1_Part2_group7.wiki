@@ -86,8 +86,54 @@ This interactive feature helps guide user engagement by displaying a small float
    - [Description of second interaction].
 
 ## CSS Design
-Custom CSS applied for unique styling using the **CSS box model**. 
-- Floated elements (e.g., sidebar, image) to add a dynamic design.
+# style.css Overview
+
+The `style.css` file controls the design and appearance of the website, implementing custom styles to ensure brand consistency and a user-friendly interface.
+
+## Color Scheme
+The website uses a modern, clean color palette to create a professional and appealing design:
+
+### Primary Colors:
+- **Dark Background**: `#1C1C1E` for the navbar and footer, ensuring a strong contrast.
+- **Bright Blue**: `#00A8E8` is used for buttons, links, and headings to highlight important areas.
+
+### Text Colors:
+- **White**: `#FFFFFF` is used on dark backgrounds (navbar, footer).
+- **Black**: `#000000` is used for body text on lighter backgrounds for readability.
+
+## Typography
+The font choices are consistent and modern, ensuring readability:
+
+- **Headings**: Use the `Poppins` font family, providing bold, clean typography for titles and important text.
+- **Body Text**: Uses `Roboto`, a highly readable sans-serif font.
+- **Font Weights**: Headings have heavier font weights to stand out, while the body text remains light and easy to read.
+
+## Service Cards
+The service cards feature subtle animations to enhance user interaction:
+
+- **Image Hover Effect**: On hover, the card images zoom in slightly, drawing attention to the card.
+- **Text Fade-In**: Card text appears with a smooth transition when hovered over, providing additional information.
+
+These animations help create a more dynamic and engaging user experience.
+
+## Button Styles
+Call-to-action buttons are styled to ensure they are noticeable and interactive:
+
+- **Default Button**: Features a white border and text, maintaining a clean, minimalist appearance.
+- **Hover Effect**: On hover, buttons switch to the primary blue `#00A8E8`, signaling interactivity and drawing attention to the user action.
+
+## Navbar
+The navbar is designed to remain fixed at the top of the page for ease of navigation:
+
+- **Dark Background**: A dark color `#1C1C1E` provides a professional look and allows the white text links to stand out.
+- **Hover Transitions**: Links change color slightly on hover to signal interactivity.
+
+## Responsive Design
+The website is fully responsive, ensuring it works well on all devices:
+
+- **Media Queries**: Custom media queries ensure that fonts, images, and layouts scale appropriately for smaller screen sizes (mobile and tablet devices).
+- **Mobile Navbar**: The navbar collapses into a hamburger menu on smaller screens to improve navigation on mobile devices.
+
 
 Screenshots of the pages:
 - [Screenshot 1: Home Page]
