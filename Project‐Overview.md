@@ -17,5 +17,5 @@ This part involves deploying the static website on an **AWS EC2 instance** conta
 3. **Docker**: A Docker container encapsulates the website and server configuration.
 
 Explore further details in the following sections:
-- [Static Website Creation](https://github.com/<username>/<repository>/wiki/Static-Website-Creation)
+- [Static Website Creation](https://github.com/shicozar/Project1_Part2_group7/wiki/Static-Website-Creation)
 - [AWS EC2 Deployment](https://github.com/<username>/<repository>/wiki/AWS-EC2-Deployment)
