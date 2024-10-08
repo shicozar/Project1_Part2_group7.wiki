@@ -86,7 +86,7 @@ This interactive feature helps guide user engagement by displaying a small float
    - [Description of second interaction].
 
 ## CSS Design
-# style.css Overview
+## style.css 
 
 The `style.css` file controls the design and appearance of the website, implementing custom styles to ensure brand consistency and a user-friendly interface.
 
