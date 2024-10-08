@@ -18,4 +18,4 @@ This part involves deploying the static website on an **AWS EC2 instance** conta
 
 Explore further details in the following sections:
 - [Static Website Creation](https://github.com/shicozar/Project1_Part2_group7/wiki/Static-Website-Creation)
-- [AWS EC2 Deployment](https://github.com/<username>/<repository>/wiki/AWS-EC2-Deployment)
+- [AWS EC2 Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/AWS-EC2-Deployment)
