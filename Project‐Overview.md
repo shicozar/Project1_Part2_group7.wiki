@@ -1,21 +1,17 @@
 # Project Overview
 
-## Part 1: Static Website Creation
-This part of the project involves creating a static website with three pages: **Home**, **About**, and **Contact**. The website is developed using:
-- HTML, CSS for structure and styling
-- **Bootstrap** for responsive design
-- **JavaScript** for interactions
+## Introduction
+This project involves the creation, deployment, and hosting of a static website using HTML, CSS, JavaScript, and various AWS services. The project is divided into three main parts, each focusing on different aspects of web development and cloud computing.
 
-## Part 2: Deployment via AWS EC2
-This part involves deploying the static website on an **AWS EC2 instance** containerizing it using **Docker**. The website is accessible via the public IP of the EC2 instance.
+## Objectives
+- **Part 1**: Create a responsive static website with a Home, About, and Contact page using HTML, CSS, and Bootstrap. Implement two JavaScript interactions, including responsive menu realignment using Bootstrap.
+- **Part 2**: Set up an AWS EC2 instance, install an Apache web server, and upload the website content. Create and manage a Docker container containing all necessary software for hosting the website.
+- **Part 3**: Deploy the static website on AWS S3, enabling efficient hosting and delivery.
 
-### Key Features:
-1. **Bootstrap Integration**: Ensures responsive design.
-2. **JavaScript Interactions**:
-   - Responsive menu realignment for browser resizing.
-   - [Second interaction description].
-3. **Docker**: A Docker container encapsulates the website and server configuration.
-
-Explore further details in the following sections:
-- [Static Website Creation](https://github.com/shicozar/Project1_Part2_group7/wiki/Static-Website-Creation)
-- [AWS EC2 Deployment](https://github.com/shicozar/Project1_Part2_group7/wiki/AWS-EC2-Deployment)
+## Technologies Used
+- **HTML/CSS**: For structuring and styling the website.
+- **JavaScript**: For interactive features and dynamic content.
+- **Bootstrap**: For responsive design and layout management.
+- **AWS EC2**: For hosting the website on a virtual server.
+- **Docker**: For containerizing the web server and static content.
+- **AWS S3**: For hosting the website as a static resource.
